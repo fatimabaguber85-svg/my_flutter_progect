@@ -1,0 +1,27 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins
+.idea/
+.vscode/
+.flutter-plugins
+*.iml
+
+# Android
+**/android/.gradle/
+**/android/app/*.keystore
+**/android/local.properties
+
+# iOS
+**/ios/Pods/
+**/ios/Runner.xcworkspace/
+**/ios/Flutter/.last_build_id
+
+# Misc
+*.log
+*.lock
+.DS_Store
